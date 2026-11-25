@@ -17,7 +17,7 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'choosing-fabric', title: 'انتخاب پارچه؛ جزئیاتی که تفاوت می‌سازند', category: 'پارچه', readingMinutes: 5,
-    date: '2026-09-28', image: '/images/editorial/journal-2.svg',
+    date: '2026-09-28', image: '/images/editorial/journal-2.jpg',
     excerpt: 'قبل از رنگ و مدل، به دست‌تان اعتماد کنید: پارچه همه‌چیز را در همان لحظهٔ اول می‌گوید.',
     body: [
       { type: 'p', text: 'پارچه، اولین چیزی است که بدن حس می‌کند و آخرین چیزی که فراموش می‌شود. به همین دلیل در الورا طراحی هر قطعه با انتخاب پارچه شروع می‌شود، نه با طرح.' },
@@ -30,7 +30,7 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'timeless-wardrobe', title: 'لباس‌های ماندگار در کمد لباس', category: 'فلسفه طراحی', readingMinutes: 7,
-    date: '2026-09-05', image: '/images/editorial/journal-3.svg',
+    date: '2026-09-05', image: '/images/editorial/journal-3.jpg',
     excerpt: 'چند قطعه که سال‌ها بعد هم از آن‌ها خسته نمی‌شوید و چرا باید دیرتر از چیزهای دیگر بخریدشان.',
     body: [
       { type: 'p', text: 'ماندگاری یک ویژگی فنی نیست، یک تصمیم است؛ تصمیمی که هنگام خرید گرفته می‌شود. لباسی ماندگار است که هم از نظر ساخت دوام بیاورد و هم از نظر ظاهر، با زمان دعوا نکند.' },
@@ -42,7 +42,7 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: 'layering-autumn', title: 'پاییز را لایه‌لایه بپوش', category: 'فصل', readingMinutes: 4,
-    date: '2026-10-30', image: '/images/editorial/journal-4.svg',
+    date: '2026-10-30', image: '/images/editorial/journal-4.jpg',
     excerpt: 'هوای پاییز بی‌ثبات است؛ لایه‌گذاری هوشمندانه یعنی همیشه آماده بودن، بدون سنگین‌شدن.',
     body: [
       { type: 'p', text: 'پاییز فصل تصمیم‌های نیمه‌کاره است؛ صبح سرد، ظهر ملایم، عصر باز هم سرد. جواب این بی‌ثباتی، لایه‌هاست، نه لباس سنگین‌تر.' },
