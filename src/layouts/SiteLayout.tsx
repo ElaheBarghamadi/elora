@@ -9,12 +9,9 @@ import { QuickView } from '@/components/product/QuickView';
 import { Footer } from '@/components/layout/Footer';
 import { Toaster } from '@/components/ui/Toaster';
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary';
+import { PageLoader } from '@/components/ui/PageLoader';
 import { useAuthStore } from '@/store/authStore';
 import { EASE } from '@/utils/motion';
-
-function PageLoader() {
-  return <div className="fixed inset-x-0 top-0 z-[90] h-0.5 overflow-hidden bg-transparent"><div className="h-full w-full animate-pulse bg-clay" /></div>;
-}
 
 export function SiteLayout() {
   const { pathname } = useLocation();
