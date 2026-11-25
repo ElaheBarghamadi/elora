@@ -25,6 +25,13 @@ export function computeTotals(priced: PricedLine[], shippingKey: ShippingKey | n
   const coupon = Math.min(couponDiscount, afterProduct);
   const net = afterProduct - coupon;
   const method = SHIPPING_METHODS.find((m) => m.key === shippingKey);
-  const shipping = method ? (shippingKey === 'post' && net >= FREE_SHIPPING_FROM ? 0 : method.price) : null;
+  // سبد خالی هزینه‌ی ارسال ندارد
+  const shipping = method
+    ? priced.length === 0
+      ? 0
+      : shippingKey === 'post' && net >= FREE_SHIPPING_FROM
+        ? 0
+        : method.price
+    : null;
   return { count: priced.reduce((n, p) => n + p.line.qty, 0), subtotal, productDiscount, couponDiscount: coupon, shipping, total: net + (shipping ?? 0) };
 }

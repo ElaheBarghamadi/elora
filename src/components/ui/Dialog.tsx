@@ -1,11 +1,11 @@
 import { useRef, type ReactNode } from 'react';
-import { motion, type TargetAndTransition } from 'motion/react';
+import { motion, type Target } from 'motion/react';
 import { useDialogBehavior } from '@/hooks';
 import { cx } from '@/utils/format';
 import { EASE } from '@/utils/motion';
 
 export type Placement = 'left' | 'right' | 'top' | 'center' | 'full';
-const P: Record<Placement, { cls: string; from: TargetAndTransition; to: TargetAndTransition }> = {
+const P: Record<Placement, { cls: string; from: Target; to: Target }> = {
   left: { cls: 'inset-y-0 left-0 w-full max-w-[460px]', from: { x: '-100%' }, to: { x: 0 } },
   right: { cls: 'inset-y-0 right-0 w-full max-w-[420px]', from: { x: '100%' }, to: { x: 0 } },
   top: { cls: 'inset-x-0 top-0', from: { y: '-100%' }, to: { y: 0 } },
