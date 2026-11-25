@@ -8,7 +8,6 @@ export function PageLoader() {
         <div className="h-[2px] w-40 overflow-hidden bg-line">
           <div className="h-full w-1/2 animate-[loading-bar_1.4s_ease-in-out_infinite] bg-ink" />
         </div>
-        <p className="t-caption text-mute">در حال آماده‌سازی…</p>
       </div>
 
       <div className="mt-14 grid w-full max-w-4xl grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6">
