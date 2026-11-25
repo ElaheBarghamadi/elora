@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- فونت‌ها: فایل‌های WOFF2 را در public/fonts قرار دهید (README) ---------- */
+@font-face { font-family: 'Morabba'; src: local('Morabba'), url('/fonts/Morabba-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Peyda'; src: local('Peyda'), url('/fonts/Peyda-Medium.woff2') format('woff2'); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: 'Estedad'; src: local('Estedad'), url('/fonts/Estedad-Variable.woff2') format('woff2'); font-weight: 300 800; font-display: swap; }
+
+:root {
+  /* رنگ‌ها (RGB برای پشتیبانی از opacity در Tailwind) */
+  --c-ivory: 247 244 238;  /* #F7F4EE */
+  --c-bone: 238 232 222;   /* #EEE8DE */
+  --c-paper: 252 250 247;  /* #FCFAF7 */
+  --c-ink: 39 37 33;       /* #272521 */
+  --c-mute: 119 113 104;   /* #777168 */
+  --c-brown: 139 120 101;  /* #8B7865 */
+  --c-night: 38 35 31;     /* #26231F */
+  --c-clay: 166 95 67;     /* #A65F43 */
+  --c-line: 221 213 202;   /* #DDD5CA */
+
+  /* تایپوگرافی: Inter قبل از فونت فارسی می‌آید تا حروف لاتین Inter شوند و فارسی Estedad/Vazirmatn */
+  --f-display: 'Morabba', 'Vazirmatn', 'Tahoma', sans-serif;
+  --f-head: 'Peyda', 'Vazirmatn', 'Tahoma', sans-serif;
+  --f-body: 'Inter', 'Estedad', 'Vazirmatn', 'Tahoma', sans-serif;
+  --f-latin: 'Inter', system-ui, sans-serif;
+  --f-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 68px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: rgb(var(--c-ivory)); color: rgb(var(--c-ink));
+  font-family: var(--f-body); font-size: 1rem; line-height: 1.9; font-feature-settings: 'ss01';
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+::selection { background: rgb(var(--c-clay) / .25); }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid rgb(var(--c-clay)); outline-offset: 3px; }
+
+/* ---------- مقیاس تایپوگرافی (برای متن فارسی letter-spacing صفر است تا اتصال حروف نشکند) ---------- */
+.t-hero { font-family: var(--f-display); font-weight: 700; font-size: clamp(3.4rem, 10vw, 9rem); line-height: 1.12; }
+.t-campaign { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.4rem, 6vw, 5.5rem); line-height: 1.2; }
+.t-section { font-family: var(--f-head); font-weight: 600; font-size: clamp(1.75rem, 3.4vw, 3rem); line-height: 1.45; text-wrap: balance; }
+.t-sub { font-family: var(--f-head); font-weight: 500; font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.7; }
+.t-body { font-size: 1rem; line-height: 2.05; }
+.t-product { font-family: var(--f-head); font-weight: 500; font-size: .95rem; line-height: 1.7; }
+.t-price { font-weight: 500; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.t-caption { font-size: .8rem; line-height: 1.7; color: rgb(var(--c-mute)); }
+.t-micro { font-family: var(--f-latin); font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; }
+.wordmark { font-family: var(--f-serif); font-weight: 500; letter-spacing: .34em; }
+.balance { text-wrap: balance; }
+.pretty { text-wrap: pretty; }
+
+/* ---------- اجزای پایه ---------- */
+.container-x { padding-inline: var(--gutter); max-width: 1680px; margin-inline: auto; }
+.hairline { border-color: rgb(var(--c-line)); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 48px; padding: 0 1.9rem; font-family: var(--f-head); font-weight: 500; font-size: .95rem; transition: background .5s var(--ease), color .5s var(--ease), border-color .5s var(--ease); }
+.btn-solid { background: rgb(var(--c-ink)); color: rgb(var(--c-ivory)); }
+.btn-solid:hover:not(:disabled) { background: rgb(var(--c-clay)); }
+.btn-line { border: 1px solid rgb(var(--c-ink)); }
+.btn-line:hover:not(:disabled) { background: rgb(var(--c-ink)); color: rgb(var(--c-ivory)); }
+.btn-light { background: rgb(var(--c-ivory)); color: rgb(var(--c-ink)); }
+.btn-light:hover { background: rgb(var(--c-clay)); color: rgb(var(--c-ivory)); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.link-u { background: linear-gradient(currentColor, currentColor) no-repeat; background-size: 0% 1px; background-position: 100% 100%; transition: background-size .6s var(--ease); padding-bottom: 2px; }
+[dir='rtl'] .link-u { background-position: 100% 100%; }
+.link-u:hover, .link-u:focus-visible { background-size: 100% 1px; }
+.field { width: 100%; min-height: 50px; padding: .6rem 0; background: transparent; border: 0; border-bottom: 1px solid rgb(var(--c-line)); border-radius: 0; font: inherit; transition: border-color .4s var(--ease); }
+.field:focus { outline: 0; border-color: rgb(var(--c-ink)); }
+.field[aria-invalid='true'] { border-color: rgb(var(--c-clay)); }
+.skeleton { background: linear-gradient(90deg, rgb(var(--c-bone)) 25%, rgb(var(--c-ivory)) 50%, rgb(var(--c-bone)) 75%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+bdi, .ltr { unicode-bidi: isolate; }
+.ltr { direction: ltr; display: inline-block; font-family: var(--f-latin); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

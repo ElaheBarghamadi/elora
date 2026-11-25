@@ -1,0 +1,2023 @@
+[
+ {
+  "id": "p01",
+  "slug": "rez-linen-mantou",
+  "name": "مانتو کتان رِز",
+  "latinName": "Rez Linen Mantou",
+  "sku": "EL-MA01",
+  "category": "mantou",
+  "price": 4890000,
+  "colors": [
+   "bone",
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-MA01-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 2,
+    "sku": "EL-MA01-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-MA01-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-MA01-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-MA01-BO-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-MA01-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-MA01-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 0,
+    "sku": "EL-MA01-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 2,
+    "sku": "EL-MA01-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 3,
+    "sku": "EL-MA01-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/rez-linen-mantou-1.svg",
+   "/images/products/rez-linen-mantou-2.svg"
+  ],
+  "description": "مانتویی بلند با خط‌های صاف و یقهٔ ساده. کتان شسته در تماس با پوست خنک می‌ماند و با هر بار پوشیدن نرم‌تر می‌شود.",
+  "material": "۱۰۰٪ کتان شسته",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": true,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p02",
+  "slug": "saye-long-mantou",
+  "name": "مانتو بلند سایه",
+  "latinName": "Saye Long Mantou",
+  "sku": "EL-MA02",
+  "category": "mantou",
+  "price": 5650000,
+  "discountPrice": 4790000,
+  "colors": [
+   "taupe",
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-MA02-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-MA02-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-MA02-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-MA02-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 3,
+    "sku": "EL-MA02-TA-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-MA02-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-MA02-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-MA02-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-MA02-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 0,
+    "sku": "EL-MA02-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/saye-long-mantou-1.svg",
+   "/images/products/saye-long-mantou-2.svg"
+  ],
+  "description": "برشی روان و بدون زیادهٔ تزئین؛ افتادگی پارچه کل طراحی را می‌سازد. مناسب لایه‌گذاری زیر کت یا تنها.",
+  "material": "۷۰٪ ویسکوز، ۳۰٪ پلی‌آمید",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "p03",
+  "slug": "merino-kimono-mantou",
+  "name": "مانتو کیمونویی مرینوس",
+  "latinName": "Merino Kimono Mantou",
+  "sku": "EL-MA03",
+  "category": "mantou",
+  "price": 6200000,
+  "colors": [
+   "umber",
+   "bone"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "umber",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-MA03-UM-XS"
+   },
+   {
+    "color": "umber",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-MA03-UM-S"
+   },
+   {
+    "color": "umber",
+    "size": "M",
+    "stock": 2,
+    "sku": "EL-MA03-UM-M"
+   },
+   {
+    "color": "umber",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-MA03-UM-L"
+   },
+   {
+    "color": "umber",
+    "size": "XL",
+    "stock": 5,
+    "sku": "EL-MA03-UM-XL"
+   },
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-MA03-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-MA03-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-MA03-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-MA03-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-MA03-BO-XL"
+   }
+  ],
+  "images": [
+   "/images/products/merino-kimono-mantou-1.svg",
+   "/images/products/merino-kimono-mantou-2.svg"
+  ],
+  "description": "آستین‌های گشاد و بسته‌شدن با کمربند همرنگ. پشم مرینوس سبک است و در روزهای سرد پاییز گرمای ملایمی می‌دهد.",
+  "material": "۸۰٪ پشم مرینوس، ۲۰٪ پلی‌آمید",
+  "care": [
+   "خشک‌شویی توصیه می‌شود",
+   "پس از استفاده روی چوب‌لباسی پهن آویزان شود",
+   "برای رفع چروک از بخارگیر استفاده کنید"
+  ],
+  "featured": false,
+  "isNew": true,
+  "collections": [
+   "autumn"
+  ]
+ },
+ {
+  "id": "p04",
+  "slug": "ava-silk-blouse",
+  "name": "شومیز ابریشمی آوا",
+  "latinName": "Ava Silk Blouse",
+  "sku": "EL-SH04",
+  "category": "shirt",
+  "price": 3450000,
+  "colors": [
+   "bone",
+   "rust"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 2,
+    "sku": "EL-SH04-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 1,
+    "sku": "EL-SH04-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-SH04-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-SH04-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 6,
+    "sku": "EL-SH04-BO-XL"
+   },
+   {
+    "color": "rust",
+    "size": "XS",
+    "stock": 0,
+    "sku": "EL-SH04-RU-XS"
+   },
+   {
+    "color": "rust",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-SH04-RU-S"
+   },
+   {
+    "color": "rust",
+    "size": "M",
+    "stock": 6,
+    "sku": "EL-SH04-RU-M"
+   },
+   {
+    "color": "rust",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-SH04-RU-L"
+   },
+   {
+    "color": "rust",
+    "size": "XL",
+    "stock": 5,
+    "sku": "EL-SH04-RU-XL"
+   }
+  ],
+  "images": [
+   "/images/products/ava-silk-blouse-1.svg",
+   "/images/products/ava-silk-blouse-2.svg"
+  ],
+  "description": "شومیزی سبک با براقیت ملایم ابریشم. دکمه‌های صدفی و یقهٔ باز، حس رسمی را بدون سختی می‌دهد.",
+  "material": "۱۰۰٪ ابریشم طبیعی",
+  "care": [
+   "شستشو با دست و شوینده ملایم",
+   "بدون چلاندن، در سایه خشک شود",
+   "اتوی کم‌حرارت از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "everyday",
+   "minimal"
+  ]
+ },
+ {
+  "id": "p05",
+  "slug": "poplin-stand-collar-shirt",
+  "name": "پیراهن پوپلین یقه‌ایستاده",
+  "latinName": "Poplin Stand-Collar Shirt",
+  "sku": "EL-SH05",
+  "category": "shirt",
+  "price": 2380000,
+  "colors": [
+   "ivory"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "ivory",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-SH05-IV-XS"
+   },
+   {
+    "color": "ivory",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-SH05-IV-S"
+   },
+   {
+    "color": "ivory",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-SH05-IV-M"
+   },
+   {
+    "color": "ivory",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-SH05-IV-L"
+   },
+   {
+    "color": "ivory",
+    "size": "XL",
+    "stock": 6,
+    "sku": "EL-SH05-IV-XL"
+   }
+  ],
+  "images": [
+   "/images/products/poplin-stand-collar-shirt-1.svg",
+   "/images/products/poplin-stand-collar-shirt-2.svg"
+  ],
+  "description": "پوپلین فشرده با ایستادگی مناسب؛ یقه‌ای ایستاده که حتی بدون اتو هم مرتب می‌ماند.",
+  "material": "۱۰۰٪ پنبهٔ پوپلین",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p06",
+  "slug": "nila-cotton-shirt",
+  "name": "شومیز کتان نیلا",
+  "latinName": "Nila Cotton Shirt",
+  "sku": "EL-SH06",
+  "category": "shirt",
+  "price": 2150000,
+  "discountPrice": 1790000,
+  "colors": [
+   "sand",
+   "ivory"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "sand",
+    "size": "XS",
+    "stock": 1,
+    "sku": "EL-SH06-SA-XS"
+   },
+   {
+    "color": "sand",
+    "size": "S",
+    "stock": 0,
+    "sku": "EL-SH06-SA-S"
+   },
+   {
+    "color": "sand",
+    "size": "M",
+    "stock": 2,
+    "sku": "EL-SH06-SA-M"
+   },
+   {
+    "color": "sand",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-SH06-SA-L"
+   },
+   {
+    "color": "sand",
+    "size": "XL",
+    "stock": 5,
+    "sku": "EL-SH06-SA-XL"
+   },
+   {
+    "color": "ivory",
+    "size": "XS",
+    "stock": 6,
+    "sku": "EL-SH06-IV-XS"
+   },
+   {
+    "color": "ivory",
+    "size": "S",
+    "stock": 1,
+    "sku": "EL-SH06-IV-S"
+   },
+   {
+    "color": "ivory",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-SH06-IV-M"
+   },
+   {
+    "color": "ivory",
+    "size": "L",
+    "stock": 2,
+    "sku": "EL-SH06-IV-L"
+   },
+   {
+    "color": "ivory",
+    "size": "XL",
+    "stock": 5,
+    "sku": "EL-SH06-IV-XL"
+   }
+  ],
+  "images": [
+   "/images/products/nila-cotton-shirt-1.svg",
+   "/images/products/nila-cotton-shirt-2.svg"
+  ],
+  "description": "شومیزی گشاد با شانهٔ افتاده، مناسب روزهای پرتحرک. جیب پنهان در درز کنار.",
+  "material": "۱۰۰٪ کتان",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p07",
+  "slug": "mahan-midi-dress",
+  "name": "پیراهن میدی ماهان",
+  "latinName": "Mahan Midi Dress",
+  "sku": "EL-DR07",
+  "category": "dress",
+  "price": 5200000,
+  "colors": [
+   "charcoal",
+   "taupe"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-DR07-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-DR07-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-DR07-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-DR07-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-DR07-CH-XL"
+   },
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 1,
+    "sku": "EL-DR07-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 6,
+    "sku": "EL-DR07-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 2,
+    "sku": "EL-DR07-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-DR07-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-DR07-TA-XL"
+   }
+  ],
+  "images": [
+   "/images/products/mahan-midi-dress-1.svg",
+   "/images/products/mahan-midi-dress-2.svg"
+  ],
+  "description": "پیراهنی با خط کمر ظریف و دامن گشاد تا زیر زانو. افتادگی پارچه در حرکت دیده می‌شود.",
+  "material": "۶۵٪ ویسکوز، ۳۵٪ ویسکوز بامبو",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "p08",
+  "slug": "wrap-linen-dress",
+  "name": "پیراهن کتان پیچ",
+  "latinName": "Wrap Linen Dress",
+  "sku": "EL-DR08",
+  "category": "dress",
+  "price": 4380000,
+  "colors": [
+   "bone",
+   "rust"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-DR08-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-DR08-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 1,
+    "sku": "EL-DR08-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-DR08-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 3,
+    "sku": "EL-DR08-BO-XL"
+   },
+   {
+    "color": "rust",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-DR08-RU-XS"
+   },
+   {
+    "color": "rust",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-DR08-RU-S"
+   },
+   {
+    "color": "rust",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-DR08-RU-M"
+   },
+   {
+    "color": "rust",
+    "size": "L",
+    "stock": 2,
+    "sku": "EL-DR08-RU-L"
+   },
+   {
+    "color": "rust",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-DR08-RU-XL"
+   }
+  ],
+  "images": [
+   "/images/products/wrap-linen-dress-1.svg",
+   "/images/products/wrap-linen-dress-2.svg"
+  ],
+  "description": "یقهٔ ضربدری و بند کمر قابل تنظیم؛ یک پیراهن که با هر اندازه‌ای خوش می‌نشیند.",
+  "material": "۱۰۰٪ کتان",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": true,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p09",
+  "slug": "sarvin-column-dress",
+  "name": "پیراهن ستونی سروین",
+  "latinName": "Sarvin Column Dress",
+  "sku": "EL-DR09",
+  "category": "dress",
+  "price": 6950000,
+  "colors": [
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 0,
+    "sku": "EL-DR09-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 0,
+    "sku": "EL-DR09-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 0,
+    "sku": "EL-DR09-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 0,
+    "sku": "EL-DR09-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 0,
+    "sku": "EL-DR09-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/sarvin-column-dress-1.svg",
+   "/images/products/sarvin-column-dress-2.svg"
+  ],
+  "description": "خط‌های عمودی و یکدست؛ سادهٔ شب. کرپ ویسکوز بدون چروک و با افتادگی دقیق.",
+  "material": "۹۵٪ ویسکوز کرپ، ۵٪ الاستان",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "p10",
+  "slug": "wide-viscose-trousers",
+  "name": "شلوار گشاد ویسکوز",
+  "latinName": "Wide Viscose Trousers",
+  "sku": "EL-TR10",
+  "category": "trousers",
+  "price": 2980000,
+  "colors": [
+   "charcoal",
+   "taupe",
+   "bone"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-TR10-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 6,
+    "sku": "EL-TR10-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-TR10-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 6,
+    "sku": "EL-TR10-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 3,
+    "sku": "EL-TR10-CH-XL"
+   },
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 6,
+    "sku": "EL-TR10-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 2,
+    "sku": "EL-TR10-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 1,
+    "sku": "EL-TR10-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 2,
+    "sku": "EL-TR10-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 0,
+    "sku": "EL-TR10-TA-XL"
+   },
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 0,
+    "sku": "EL-TR10-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 1,
+    "sku": "EL-TR10-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 1,
+    "sku": "EL-TR10-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-TR10-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-TR10-BO-XL"
+   }
+  ],
+  "images": [
+   "/images/products/wide-viscose-trousers-1.svg",
+   "/images/products/wide-viscose-trousers-2.svg"
+  ],
+  "description": "پاچهٔ گشاد، کمر بلند و ساده. یک شلوار پایه که با هر بالاپوشی ست می‌شود.",
+  "material": "۱۰۰٪ ویسکوز",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "minimal",
+   "everyday"
+  ]
+ },
+ {
+  "id": "p11",
+  "slug": "straight-wool-trousers",
+  "name": "شلوار پارچه‌ای مستقیم",
+  "latinName": "Straight Wool Trousers",
+  "sku": "EL-TR11",
+  "category": "trousers",
+  "price": 3650000,
+  "colors": [
+   "umber",
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "umber",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-TR11-UM-XS"
+   },
+   {
+    "color": "umber",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-TR11-UM-S"
+   },
+   {
+    "color": "umber",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-TR11-UM-M"
+   },
+   {
+    "color": "umber",
+    "size": "L",
+    "stock": 4,
+    "sku": "EL-TR11-UM-L"
+   },
+   {
+    "color": "umber",
+    "size": "XL",
+    "stock": 5,
+    "sku": "EL-TR11-UM-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-TR11-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-TR11-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-TR11-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-TR11-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-TR11-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/straight-wool-trousers-1.svg",
+   "/images/products/straight-wool-trousers-2.svg"
+  ],
+  "description": "برش مستقیم با اتوی ثابت جلو. پارچهٔ پشمی نیمه‌سنگین برای پاییز و زمستان.",
+  "material": "۶۰٪ پشم، ۴۰٪ پلی‌استر",
+  "care": [
+   "خشک‌شویی توصیه می‌شود",
+   "پس از استفاده روی چوب‌لباسی پهن آویزان شود",
+   "برای رفع چروک از بخارگیر استفاده کنید"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "autumn"
+  ]
+ },
+ {
+  "id": "p12",
+  "slug": "linen-drawstring-trousers",
+  "name": "شلوار کتان کمرکش",
+  "latinName": "Linen Drawstring Trousers",
+  "sku": "EL-TR12",
+  "category": "trousers",
+  "price": 2450000,
+  "discountPrice": 1990000,
+  "colors": [
+   "sand",
+   "bone"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "sand",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-TR12-SA-XS"
+   },
+   {
+    "color": "sand",
+    "size": "S",
+    "stock": 0,
+    "sku": "EL-TR12-SA-S"
+   },
+   {
+    "color": "sand",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-TR12-SA-M"
+   },
+   {
+    "color": "sand",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-TR12-SA-L"
+   },
+   {
+    "color": "sand",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-TR12-SA-XL"
+   },
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-TR12-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 1,
+    "sku": "EL-TR12-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-TR12-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 4,
+    "sku": "EL-TR12-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 0,
+    "sku": "EL-TR12-BO-XL"
+   }
+  ],
+  "images": [
+   "/images/products/linen-drawstring-trousers-1.svg",
+   "/images/products/linen-drawstring-trousers-2.svg"
+  ],
+  "description": "کمر کش با بند، راحت و سبک. برای روزهایی که می‌خواهید بی‌دغدغه‌ باشید.",
+  "material": "۱۰۰٪ کتان",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p13",
+  "slug": "arman-wool-coat",
+  "name": "کت بلند پشمی آرمان",
+  "latinName": "Arman Wool Coat",
+  "sku": "EL-CO13",
+  "category": "coat",
+  "price": 9800000,
+  "colors": [
+   "taupe",
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-CO13-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 2,
+    "sku": "EL-CO13-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 2,
+    "sku": "EL-CO13-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-CO13-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 3,
+    "sku": "EL-CO13-TA-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 1,
+    "sku": "EL-CO13-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CO13-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-CO13-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-CO13-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 2,
+    "sku": "EL-CO13-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/arman-wool-coat-1.svg",
+   "/images/products/arman-wool-coat-2.svg"
+  ],
+  "description": "کتی بلند با شانهٔ افتاده و یقهٔ پهن. آستر ساتن و دو جیب عمیق؛ برای سال‌ها پوشیدن ساخته شده.",
+  "material": "۸۰٪ پشم، ۲۰٪ کشمیر",
+  "care": [
+   "خشک‌شویی توصیه می‌شود",
+   "پس از استفاده روی چوب‌لباسی پهن آویزان شود",
+   "برای رفع چروک از بخارگیر استفاده کنید"
+  ],
+  "featured": true,
+  "isNew": true,
+  "collections": [
+   "autumn"
+  ]
+ },
+ {
+  "id": "p14",
+  "slug": "nika-blazer",
+  "name": "کت بلیزر نیکا",
+  "latinName": "Nika Blazer",
+  "sku": "EL-CO14",
+  "category": "coat",
+  "price": 5900000,
+  "colors": [
+   "charcoal",
+   "bone"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 0,
+    "sku": "EL-CO14-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 0,
+    "sku": "EL-CO14-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-CO14-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 6,
+    "sku": "EL-CO14-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 2,
+    "sku": "EL-CO14-CH-XL"
+   },
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-CO14-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CO14-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 6,
+    "sku": "EL-CO14-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-CO14-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-CO14-BO-XL"
+   }
+  ],
+  "images": [
+   "/images/products/nika-blazer-1.svg",
+   "/images/products/nika-blazer-2.svg"
+  ],
+  "description": "بلیزری ساختارمند با شانهٔ نرم. با شلوار و پیراهن ساده، یک ست کامل است.",
+  "material": "۷۰٪ پشم، ۳۰٪ ویسکوز",
+  "care": [
+   "خشک‌شویی توصیه می‌شود",
+   "پس از استفاده روی چوب‌لباسی پهن آویزان شود",
+   "برای رفع چروک از بخارگیر استفاده کنید"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "autumn",
+   "minimal"
+  ]
+ },
+ {
+  "id": "p15",
+  "slug": "tweed-short-jacket",
+  "name": "کت کوتاه توید",
+  "latinName": "Tweed Short Jacket",
+  "sku": "EL-CO15",
+  "category": "coat",
+  "price": 7250000,
+  "colors": [
+   "umber"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "umber",
+    "size": "XS",
+    "stock": 1,
+    "sku": "EL-CO15-UM-XS"
+   },
+   {
+    "color": "umber",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CO15-UM-S"
+   },
+   {
+    "color": "umber",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-CO15-UM-M"
+   },
+   {
+    "color": "umber",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-CO15-UM-L"
+   },
+   {
+    "color": "umber",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-CO15-UM-XL"
+   }
+  ],
+  "images": [
+   "/images/products/tweed-short-jacket-1.svg",
+   "/images/products/tweed-short-jacket-2.svg"
+  ],
+  "description": "توید بافت‌دار با لبه‌های بی‌پایان. کوتاه و کم‌حجم، مناسب لایه‌گذاری.",
+  "material": "۶۰٪ پشم، ۴۰٪ پنبه",
+  "care": [
+   "خشک‌شویی توصیه می‌شود",
+   "پس از استفاده روی چوب‌لباسی پهن آویزان شود",
+   "برای رفع چروک از بخارگیر استفاده کنید"
+  ],
+  "featured": false,
+  "isNew": true,
+  "collections": [
+   "autumn"
+  ]
+ },
+ {
+  "id": "p16",
+  "slug": "linen-trench",
+  "name": "ترنچ کتان",
+  "latinName": "Linen Trench",
+  "sku": "EL-CO16",
+  "category": "coat",
+  "price": 8400000,
+  "colors": [
+   "sand",
+   "charcoal"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "sand",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-CO16-SA-XS"
+   },
+   {
+    "color": "sand",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CO16-SA-S"
+   },
+   {
+    "color": "sand",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-CO16-SA-M"
+   },
+   {
+    "color": "sand",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-CO16-SA-L"
+   },
+   {
+    "color": "sand",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-CO16-SA-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-CO16-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CO16-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-CO16-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-CO16-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 0,
+    "sku": "EL-CO16-CH-XL"
+   }
+  ],
+  "images": [
+   "/images/products/linen-trench-1.svg",
+   "/images/products/linen-trench-2.svg"
+  ],
+  "description": "ترنچی سبک برای روزهای نیمه‌سرد با کمربند و دکمه‌های مات.",
+  "material": "۱۰۰٪ کتان سنگین",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "autumn"
+  ]
+ },
+ {
+  "id": "p17",
+  "slug": "jersey-lounge-set",
+  "name": "ست راحتی ژرسه",
+  "latinName": "Jersey Lounge Set",
+  "sku": "EL-CA17",
+  "category": "casual",
+  "price": 2780000,
+  "colors": [
+   "bone",
+   "taupe"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "bone",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-CA17-BO-XS"
+   },
+   {
+    "color": "bone",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-CA17-BO-S"
+   },
+   {
+    "color": "bone",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-CA17-BO-M"
+   },
+   {
+    "color": "bone",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-CA17-BO-L"
+   },
+   {
+    "color": "bone",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-CA17-BO-XL"
+   },
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-CA17-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-CA17-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 1,
+    "sku": "EL-CA17-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 3,
+    "sku": "EL-CA17-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-CA17-TA-XL"
+   }
+  ],
+  "images": [
+   "/images/products/jersey-lounge-set-1.svg",
+   "/images/products/jersey-lounge-set-2.svg"
+  ],
+  "description": "ست دو تکه از ژرسهٔ نرم؛ برای خانه و بیرون رفتن‌های کوتاه.",
+  "material": "۹۵٪ پنبه، ۵٪ الاستان",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p18",
+  "slug": "minimal-cotton-hoodie",
+  "name": "هودی پنبه‌ای مینیمال",
+  "latinName": "Minimal Cotton Hoodie",
+  "sku": "EL-CA18",
+  "category": "casual",
+  "price": 2350000,
+  "colors": [
+   "charcoal",
+   "sand"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-CA18-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CA18-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 6,
+    "sku": "EL-CA18-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 0,
+    "sku": "EL-CA18-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 2,
+    "sku": "EL-CA18-CH-XL"
+   },
+   {
+    "color": "sand",
+    "size": "XS",
+    "stock": 5,
+    "sku": "EL-CA18-SA-XS"
+   },
+   {
+    "color": "sand",
+    "size": "S",
+    "stock": 3,
+    "sku": "EL-CA18-SA-S"
+   },
+   {
+    "color": "sand",
+    "size": "M",
+    "stock": 4,
+    "sku": "EL-CA18-SA-M"
+   },
+   {
+    "color": "sand",
+    "size": "L",
+    "stock": 6,
+    "sku": "EL-CA18-SA-L"
+   },
+   {
+    "color": "sand",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-CA18-SA-XL"
+   }
+  ],
+  "images": [
+   "/images/products/minimal-cotton-hoodie-1.svg",
+   "/images/products/minimal-cotton-hoodie-2.svg"
+  ],
+  "description": "هودی ساده بدون لوگوی درشت، با کلاه دولایه و پارچهٔ پشمک‌دار نرم.",
+  "material": "۱۰۰٪ پنبهٔ ارگانیک",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": true,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p19",
+  "slug": "pima-organic-tee",
+  "name": "تی‌شرت پیما ارگانیک",
+  "latinName": "Pima Organic Tee",
+  "sku": "EL-CA19",
+  "category": "casual",
+  "price": 980000,
+  "colors": [
+   "ivory",
+   "charcoal",
+   "taupe"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "variants": [
+   {
+    "color": "ivory",
+    "size": "XS",
+    "stock": 4,
+    "sku": "EL-CA19-IV-XS"
+   },
+   {
+    "color": "ivory",
+    "size": "S",
+    "stock": 4,
+    "sku": "EL-CA19-IV-S"
+   },
+   {
+    "color": "ivory",
+    "size": "M",
+    "stock": 0,
+    "sku": "EL-CA19-IV-M"
+   },
+   {
+    "color": "ivory",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-CA19-IV-L"
+   },
+   {
+    "color": "ivory",
+    "size": "XL",
+    "stock": 2,
+    "sku": "EL-CA19-IV-XL"
+   },
+   {
+    "color": "charcoal",
+    "size": "XS",
+    "stock": 3,
+    "sku": "EL-CA19-CH-XS"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-CA19-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 3,
+    "sku": "EL-CA19-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 5,
+    "sku": "EL-CA19-CH-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "XL",
+    "stock": 1,
+    "sku": "EL-CA19-CH-XL"
+   },
+   {
+    "color": "taupe",
+    "size": "XS",
+    "stock": 6,
+    "sku": "EL-CA19-TA-XS"
+   },
+   {
+    "color": "taupe",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-CA19-TA-S"
+   },
+   {
+    "color": "taupe",
+    "size": "M",
+    "stock": 1,
+    "sku": "EL-CA19-TA-M"
+   },
+   {
+    "color": "taupe",
+    "size": "L",
+    "stock": 6,
+    "sku": "EL-CA19-TA-L"
+   },
+   {
+    "color": "taupe",
+    "size": "XL",
+    "stock": 4,
+    "sku": "EL-CA19-TA-XL"
+   }
+  ],
+  "images": [
+   "/images/products/pima-organic-tee-1.svg",
+   "/images/products/pima-organic-tee-2.svg"
+  ],
+  "description": "تی‌شرت پایه از پنبهٔ الیاف‌بلند. یقهٔ گرد که با شستشو شکل خودش را حفظ می‌کند.",
+  "material": "۱۰۰٪ پنبهٔ پیما",
+  "care": [
+   "شستشو با دست یا چرخهٔ ملایم در ۳۰ درجه",
+   "از سفیدکننده استفاده نشود",
+   "در سایه خشک شود",
+   "اتوی ملایم از پشت پارچه"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "everyday"
+  ]
+ },
+ {
+  "id": "p20",
+  "slug": "silk-twill-scarf",
+  "name": "شال ابریشم ساده",
+  "latinName": "Silk Twill Scarf",
+  "sku": "EL-AC20",
+  "category": "accessory",
+  "price": 1850000,
+  "colors": [
+   "rust",
+   "bone",
+   "umber"
+  ],
+  "sizes": [
+   "FREE"
+  ],
+  "variants": [
+   {
+    "color": "rust",
+    "size": "FREE",
+    "stock": 5,
+    "sku": "EL-AC20-RU-FREE"
+   },
+   {
+    "color": "bone",
+    "size": "FREE",
+    "stock": 6,
+    "sku": "EL-AC20-BO-FREE"
+   },
+   {
+    "color": "umber",
+    "size": "FREE",
+    "stock": 3,
+    "sku": "EL-AC20-UM-FREE"
+   }
+  ],
+  "images": [
+   "/images/products/silk-twill-scarf-1.svg",
+   "/images/products/silk-twill-scarf-2.svg"
+  ],
+  "description": "شالی مربع از ابریشم توییل با لبه‌های دست‌دوز. بدون نقش؛ فقط رنگ و براقیت.",
+  "material": "۱۰۰٪ ابریشم توییل",
+  "care": [
+   "شستشو با دست و شوینده ملایم",
+   "بدون چلاندن، در سایه خشک شود",
+   "اتوی کم‌حرارت از پشت پارچه"
+  ],
+  "featured": true,
+  "isNew": false,
+  "collections": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "p21",
+  "slug": "leather-top-handle-bag",
+  "name": "کیف چرمی دسته‌دار",
+  "latinName": "Leather Top-Handle Bag",
+  "sku": "EL-AC21",
+  "category": "accessory",
+  "price": 7900000,
+  "colors": [
+   "umber",
+   "charcoal"
+  ],
+  "sizes": [
+   "FREE"
+  ],
+  "variants": [
+   {
+    "color": "umber",
+    "size": "FREE",
+    "stock": 3,
+    "sku": "EL-AC21-UM-FREE"
+   },
+   {
+    "color": "charcoal",
+    "size": "FREE",
+    "stock": 5,
+    "sku": "EL-AC21-CH-FREE"
+   }
+  ],
+  "images": [
+   "/images/products/leather-top-handle-bag-1.svg",
+   "/images/products/leather-top-handle-bag-2.svg"
+  ],
+  "description": "کیفی ساختارمند با دستهٔ کوتاه و آستر کتان. سبک، اما جا برای وسایل روزانه کم نمی‌آورد.",
+  "material": "چرم گاوی تمام‌دانه",
+  "care": [
+   "با پارچهٔ نرم و کمی مرطوب پاک شود",
+   "از تماس طولانی با آب دور نگه دارید",
+   "در کیسهٔ پارچه‌ای نگهداری شود"
+  ],
+  "featured": true,
+  "isNew": true,
+  "collections": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "p22",
+  "slug": "leather-belt",
+  "name": "کمربند چرم طبیعی",
+  "latinName": "Leather Belt",
+  "sku": "EL-AC22",
+  "category": "accessory",
+  "price": 1450000,
+  "colors": [
+   "umber",
+   "charcoal"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L"
+  ],
+  "variants": [
+   {
+    "color": "umber",
+    "size": "S",
+    "stock": 5,
+    "sku": "EL-AC22-UM-S"
+   },
+   {
+    "color": "umber",
+    "size": "M",
+    "stock": 6,
+    "sku": "EL-AC22-UM-M"
+   },
+   {
+    "color": "umber",
+    "size": "L",
+    "stock": 1,
+    "sku": "EL-AC22-UM-L"
+   },
+   {
+    "color": "charcoal",
+    "size": "S",
+    "stock": 1,
+    "sku": "EL-AC22-CH-S"
+   },
+   {
+    "color": "charcoal",
+    "size": "M",
+    "stock": 5,
+    "sku": "EL-AC22-CH-M"
+   },
+   {
+    "color": "charcoal",
+    "size": "L",
+    "stock": 2,
+    "sku": "EL-AC22-CH-L"
+   }
+  ],
+  "images": [
+   "/images/products/leather-belt-1.svg",
+   "/images/products/leather-belt-2.svg"
+  ],
+  "description": "کمربندی باریک با سگک مات. هم روی کت و هم روی شلوار خوب می‌نشیند.",
+  "material": "چرم گاوی با سگک برنجی",
+  "care": [
+   "با پارچهٔ نرم و کمی مرطوب پاک شود",
+   "از تماس طولانی با آب دور نگه دارید",
+   "در کیسهٔ پارچه‌ای نگهداری شود"
+  ],
+  "featured": false,
+  "isNew": false,
+  "collections": [
+   "minimal"
+  ]
+ }
+]
