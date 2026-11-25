@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
-import { Heart, Menu, Search, ShoppingBag, ChevronDown } from 'lucide-react';
+import { Heart, Menu, Search, ShoppingBag, ChevronDown, User } from 'lucide-react';
 import { Logo } from '@/components/ui/Logo';
 import { COLLECTIONS } from '@/data/meta';
 import { useScrolled } from '@/hooks';
+import { useAuthStore } from '@/store/authStore';
 import { useCartStore } from '@/store/cartStore';
 import { useWishlistStore } from '@/store/wishlistStore';
 import { useUiStore } from '@/store/uiStore';
@@ -30,6 +31,7 @@ export function Header() {
   const [menu, setMenu] = useState(false);
   const count = useCartStore((s) => s.lines.reduce((n, l) => n + l.qty, 0));
   const wish = useWishlistStore((s) => s.ids.length);
+  const user = useAuthStore((s) => s.user);
   const { setCart, setSearch, setMenu: setMobile } = useUiStore();
   const overHero = pathname === '/' && !scrolled;
 
@@ -86,11 +88,18 @@ export function Header() {
         <Logo className="justify-self-center" />
 
         {/* end (چپ): آیکن‌ها */}
-        <div className="flex items-center justify-self-end gap-1 sm:gap-2">
-          <button className="grid h-11 w-11 place-items-center max-sm:hidden" aria-label="جستجو" onClick={() => setSearch(true)}><Search size={20} strokeWidth={1.3} /></button>
+        <div className="flex items-center justify-self-end gap-0.5 sm:gap-2">
+          <button className="grid h-10 w-10 place-items-center sm:h-11 sm:w-11" aria-label="جستجو" onClick={() => setSearch(true)}><Search size={20} strokeWidth={1.3} /></button>
           <Link to="/wishlist" className="relative grid h-11 w-11 place-items-center max-sm:hidden" aria-label={`علاقه‌مندی‌ها${wish ? ` (${toFa(wish)})` : ''}`}><Heart size={20} strokeWidth={1.3} /><Badge n={wish} /></Link>
-          <Link to="/login" className="hidden px-2 text-sm xl:block">ورود / ثبت‌نام</Link>
-          <button className="relative grid h-11 w-11 place-items-center" aria-label={`سبد خرید${count ? ` (${toFa(count)} کالا)` : ''}`} onClick={() => setCart(true)}><ShoppingBag size={20} strokeWidth={1.3} /><Badge n={count} /></button>
+          {user ? (
+            <Link to="/account" className="flex items-center gap-1.5 px-2 py-2 text-sm text-ink hover:opacity-75" aria-label="حساب کاربری">
+              <User size={19} strokeWidth={1.3} />
+              <span className="hidden xl:inline">{user.name}</span>
+            </Link>
+          ) : (
+            <Link to="/login" className="hidden px-2 text-sm xl:block">ورود / ثبت‌نام</Link>
+          )}
+          <button className="relative grid h-10 w-10 place-items-center sm:h-11 sm:w-11" aria-label={`سبد خرید${count ? ` (${toFa(count)} کالا)` : ''}`} onClick={() => setCart(true)}><ShoppingBag size={20} strokeWidth={1.3} /><Badge n={count} /></button>
         </div>
       </div>
     </header>
