@@ -6,7 +6,7 @@ export function EditorialStory() {
   return (
     <section className="container-x grid gap-12 py-28 md:grid-cols-12 md:py-44" aria-labelledby="story-h">
       <ImageReveal className="aspect-[7/9] overflow-hidden bg-bone md:col-span-6 md:col-start-1">
-        <Img src="/images/editorial/story.svg" alt="مانتو استخوانی و بلیزر قهوه‌ای در نور صبحگاهی" width={1400} height={1800} className="h-full w-full object-cover" />
+        <Img src="/images/editorial/story.jpg" alt="مانتو استخوانی و بلیزر قهوه‌ای در نور صبحگاهی" width={1400} height={1800} className="h-full w-full object-cover" />
       </ImageReveal>
       <div className="flex flex-col justify-center md:col-span-5 md:col-start-8">
         <p className="t-micro text-mute">Our story</p>

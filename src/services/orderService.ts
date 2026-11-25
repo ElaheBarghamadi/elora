@@ -25,7 +25,7 @@ export const orderService = {
   },
 
   /** ثبت سفارش *شبیه‌سازی‌شده*: هیچ پرداخت واقعی انجام نمی‌شود. */
-  async place(input: { userId: string | null; lines: CartLine[]; shipping: ShippingKey; coupon: string | null; addressText: string }): Promise<Order> {
+  async place(input: { userId: string | null; lines: CartLine[]; shipping: ShippingKey; coupon: string | null; addressText: string; cardLast4?: string }): Promise<Order> {
     await delay(1200);
     const priced = priceLines(input.lines);
     for (const p of priced) {
@@ -37,7 +37,11 @@ export const orderService = {
     const items: OrderItem[] = priced.map((p) => ({ productId: p.product.id, name: p.product.name, color: p.line.color, size: p.line.size, qty: p.line.qty, unitPrice: p.unit, image: p.product.images[0] }));
     const order: Order = {
       id: `o_${Date.now()}`, code: `EL-${Math.floor(100000 + Math.random() * 900000)}`, createdAt: new Date().toISOString(), status: 'processing',
-      paymentNote: 'پرداخت آزمایشی (شبیه‌سازی‌شده) — هیچ مبلغی دریافت نشده است', items,
+      paymentNote: 'پرداخت آزمایشی (شبیه‌سازی‌شده) — هیچ مبلغی دریافت نشده است',
+      paymentRef: `TRK-${Math.floor(10000000 + Math.random() * 90000000)}`,
+      cardLast4: input.cardLast4,
+      shippingMethod: input.shipping === 'courier' ? 'پیک تهران' : 'پست پیشتاز',
+      items,
       subtotal: t.subtotal, discount: t.productDiscount + t.couponDiscount, shipping: t.shipping ?? 0, total: t.total, addressText: input.addressText,
     };
     const all = load<Record<string, Order[]>>(KEY, {});

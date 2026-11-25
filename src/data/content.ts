@@ -3,7 +3,7 @@ import type { Article } from '@/types';
 export const ARTICLES: Article[] = [
   {
     slug: 'build-a-minimal-style', title: 'چگونه یک استایل مینیمال بسازیم؟', category: 'استایل', readingMinutes: 6,
-    date: '2026-10-12', image: '/images/editorial/journal-1.svg',
+    date: '2026-10-12', image: '/images/editorial/journal-1.jpg',
     excerpt: 'مینیمال یعنی کم‌پوشیدن نیست؛ یعنی هر قطعه دلیلی برای بودن داشته باشد.',
     body: [
       { type: 'p', text: 'استایل مینیمال را معمولاً با «کم» اشتباه می‌گیرند. اما کمد مینیمال، کمدی خالی نیست؛ کمدی است که در آن هر قطعه با بقیه حرف می‌زند و هیچ‌کدام مجبور نیست بلند فریاد بزند.' },

@@ -27,11 +27,11 @@ export const SORTS = [
 ] as const;
 
 export const COLLECTIONS: Collection[] = [
-  { slug: 'autumn', title: 'کالکشن پاییز', kicker: 'Autumn', image: '/images/editorial/collection-autumn.svg',
+  { slug: 'autumn', title: 'کالکشن پاییز', kicker: 'Autumn', image: '/images/editorial/collection-autumn.jpg',
     description: 'پشم، توید و رنگ‌های خاک. قطعاتی گرم و ساختارمند برای روزهایی که هوا کم‌کم سنگین می‌شود.' },
-  { slug: 'everyday', title: 'استایل روزمره', kicker: 'Everyday', image: '/images/editorial/collection-everyday.svg',
+  { slug: 'everyday', title: 'استایل روزمره', kicker: 'Everyday', image: '/images/editorial/collection-everyday.jpg',
     description: 'کتان، پنبه و ژرسه؛ لباس‌هایی که از صبح تا شب همراهت هستند و هیچ‌وقت خودنمایی نمی‌کنند.' },
-  { slug: 'minimal', title: 'انتخاب‌های مینیمال', kicker: 'Minimal', image: '/images/editorial/collection-minimal.svg',
+  { slug: 'minimal', title: 'انتخاب‌های مینیمال', kicker: 'Minimal', image: '/images/editorial/collection-minimal.jpg',
     description: 'خط‌های تمیز، رنگ‌های آرام و جزئیاتی که فقط از نزدیک دیده می‌شوند.' },
 ];
 

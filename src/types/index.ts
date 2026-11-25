@@ -25,5 +25,6 @@ export interface OrderItem { productId: string; name: string; color: ColorKey; s
 export type OrderStatus = 'processing' | 'shipped' | 'delivered';
 export interface Order {
   id: string; code: string; createdAt: string; status: OrderStatus; paymentNote: string;
+  paymentRef?: string; cardLast4?: string; shippingMethod?: string; postalTracking?: string;
   items: OrderItem[]; subtotal: number; discount: number; shipping: number; total: number; addressText: string;
 }

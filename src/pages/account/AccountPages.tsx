@@ -79,6 +79,12 @@ export function Profile() {
   );
 }
 
+const ORDER_STEPS: { key: Order['status']; label: string }[] = [
+  { key: 'processing', label: 'ثبت و آماده‌سازی' },
+  { key: 'shipped', label: 'تحویل به پست / ارسال' },
+  { key: 'delivered', label: 'تحویل داده شده' },
+];
+
 export function Orders() {
   const user = useAuthStore((s) => s.user);
   const [orders, setOrders] = useState<Order[] | null>(null);
@@ -86,14 +92,42 @@ export function Orders() {
   if (!orders) return <div className="skeleton h-40" />;
   if (!orders.length) return <div><h2 className="t-sub">سفارش‌ها</h2><p className="t-body mt-3 text-mute">هنوز سفارشی ثبت نکرده‌اید.</p><Link to="/shop" className="btn btn-solid mt-6">رفتن به فروشگاه</Link></div>;
   return (
-    <div><h2 className="t-sub">سفارش‌ها</h2><ul className="mt-6 space-y-6">
-      {orders.map((o) => (
-        <li key={o.id} className="border border-line p-6">
-          <div className="flex flex-wrap items-center justify-between gap-3"><p className="font-head">سفارش <bdi className="ltr">{o.code}</bdi></p><p className="t-caption">{formatDate(o.createdAt)} · {STATUS[o.status]}</p></div>
-          <ul className="mt-4 divide-y divide-line">{o.items.map((i) => <li key={i.productId + i.color + i.size} className="flex items-center gap-4 py-3"><Img src={i.image} alt="" width={800} height={1000} className="h-20 w-16 object-cover" /><div className="flex-1"><p className="t-product">{i.name}</p><p className="t-caption">{COLORS[i.color].name} · {sizeLabel(i.size)} · {toFa(i.qty)} عدد</p></div><Price value={i.unitPrice * i.qty} /></li>)}</ul>
-          <p className="mt-4 flex justify-between border-t border-line pt-4"><span>مبلغ کل</span><Price value={o.total} /></p>
-          <p className="t-caption mt-2">{o.paymentNote}</p>
-        </li>))}</ul></div>
+    <div><h2 className="t-sub">سفارش‌ها و پیگیری مرسوله</h2><ul className="mt-6 space-y-6">
+      {orders.map((o) => {
+        const activeIdx = ORDER_STEPS.findIndex((s) => s.key === o.status);
+        return (
+          <li key={o.id} className="border border-line p-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="font-head">سفارش <bdi className="ltr">{o.code}</bdi></p>
+                {o.paymentRef && <p className="t-caption mt-0.5">کد پیگیری پرداخت: <bdi className="ltr">{o.paymentRef}</bdi></p>}
+              </div>
+              <p className="t-caption">{formatDate(o.createdAt)} · <span className="font-medium text-ink">{STATUS[o.status]}</span></p>
+            </div>
+
+            <ol className="mt-5 grid grid-cols-3 gap-2 border-y border-line py-4 text-xs" aria-label="وضعیت ارسال">
+              {ORDER_STEPS.map((st, idx) => {
+                const done = idx <= activeIdx;
+                return (
+                  <li key={st.key} className={`flex items-center gap-2 ${done ? 'font-medium text-ink' : 'text-mute'}`}>
+                    <span className={`grid h-5 w-5 shrink-0 place-items-center rounded-full border ${done ? 'border-ink bg-ink text-ivory' : 'border-line'}`}>
+                      {toFa(idx + 1)}
+                    </span>
+                    <span className="truncate">{st.label}</span>
+                  </li>
+                );
+              })}
+            </ol>
+
+            <ul className="mt-4 divide-y divide-line">{o.items.map((i) => <li key={i.productId + i.color + i.size} className="flex items-center gap-4 py-3"><Img src={i.image} alt="" width={800} height={1000} className="h-20 w-16 object-cover" /><div className="flex-1"><p className="t-product">{i.name}</p><p className="t-caption">{COLORS[i.color].name} · {sizeLabel(i.size)} · {toFa(i.qty)} عدد</p></div><Price value={i.unitPrice * i.qty} /></li>)}</ul>
+            <div className="mt-4 space-y-1 border-t border-line pt-4">
+              <p className="flex justify-between"><span>مبلغ کل</span><Price value={o.total} /></p>
+              <p className="t-caption">نشانی: {o.addressText}</p>
+              <p className="t-caption">{o.paymentNote}</p>
+            </div>
+          </li>
+        );
+      })}</ul></div>
   );
 }
 

@@ -12,7 +12,7 @@ export function Hero() {
   return (
     <section ref={ref} className="relative h-[100svh] min-h-[620px] overflow-hidden bg-bone" aria-label="کمپین جدید">
       <motion.div className="absolute inset-0" initial={reduce ? false : { clipPath: 'inset(0 0 100% 0)' }} animate={{ clipPath: 'inset(0 0 0% 0)' }} transition={{ duration: 1.3, ease: EASE }}>
-        <motion.img src="/images/editorial/hero.svg" alt="مانتو و پیراهن از کالکشن پاییز الورا، آویزان در نور طبیعی" width={1800} height={1100} decoding="sync" {...({ fetchpriority: 'high' } as object)}
+        <motion.img src="/images/editorial/hero.jpg" alt="مانتو و پیراهن از کالکشن پاییز الورا، آویزان در نور طبیعی" width={1800} height={1100} decoding="sync" {...({ fetchpriority: 'high' } as object)}
           style={{ y }} initial={reduce ? false : { scale: 1.12 }} animate={{ scale: 1 }} transition={{ duration: 2, ease: EASE }}
           className="absolute inset-x-0 top-0 h-[112%] w-full object-cover object-[22%_center] md:object-center" />
       </motion.div>
