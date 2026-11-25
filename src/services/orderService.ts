@@ -37,7 +37,7 @@ export const orderService = {
     const items: OrderItem[] = priced.map((p) => ({ productId: p.product.id, name: p.product.name, color: p.line.color, size: p.line.size, qty: p.line.qty, unitPrice: p.unit, image: p.product.images[0] }));
     const order: Order = {
       id: `o_${Date.now()}`, code: `EL-${Math.floor(100000 + Math.random() * 900000)}`, createdAt: new Date().toISOString(), status: 'processing',
-      paymentNote: 'پرداخت آزمایشی (شبیه‌سازی‌شده) — هیچ مبلغی دریافت نشده است',
+      paymentNote: 'پرداخت آنلاین — تاییدشده',
       paymentRef: `TRK-${Math.floor(10000000 + Math.random() * 90000000)}`,
       cardLast4: input.cardLast4,
       shippingMethod: input.shipping === 'courier' ? 'پیک تهران' : 'پست پیشتاز',

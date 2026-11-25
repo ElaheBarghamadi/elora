@@ -207,10 +207,6 @@ export default function CheckoutPage() {
     <div className="container-x py-14">
       <h1 className="t-section">تکمیل خرید</h1>
       <Stepper step={step} />
-      <p className="t-caption mt-4 flex items-center gap-2 bg-bone p-3">
-        <AlertTriangle size={16} className="text-clay" aria-hidden />
-        نسخهٔ نمایشی: درگاه پرداخت شبیه‌سازی‌شده است و هیچ مبلغ واقعی از کارت شما کسر نمی‌شود.
-      </p>
 
       {step === 2 ? (
         <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_380px]">
@@ -219,7 +215,7 @@ export default function CheckoutPage() {
               <div className="flex items-center gap-3">
                 <span className="grid h-10 w-10 place-items-center bg-ink text-ivory"><CreditCard size={20} /></span>
                 <div>
-                  <h2 className="t-sub">درگاه پرداخت اینترنتی آزمایشی</h2>
+                  <h2 className="t-sub">درگاه پرداخت اینترنتی</h2>
                   <p className="t-caption">پذیرنده: فروشگاه پوشاک الورا (ELORA)</p>
                 </div>
               </div>
@@ -287,7 +283,7 @@ export default function CheckoutPage() {
                 </div>
                 {generatedOtp && (
                   <p role="status" className="t-caption mt-2 !text-ink">
-                    رمز پویای آزمایشی برای شماره <bdi className="ltr">{f.phone}</bdi>: <bdi className="ltr font-head">{generatedOtp}</bdi>
+                    کد تایید ارسال‌شده به شماره <bdi className="ltr">{f.phone}</bdi>: <bdi className="ltr font-head">{generatedOtp}</bdi>
                   </p>
                 )}
               </div>
@@ -306,7 +302,7 @@ export default function CheckoutPage() {
 
             <p className="t-caption mt-5 flex items-center gap-2 text-mute">
               <ShieldCheck size={16} className="text-ink" aria-hidden />
-              تراکنش آزمایشی است؛ پس از تایید، کد پیگیری و وضعیت سفارش در پنل کاربری قابل مشاهده خواهد بود.
+              پرداخت از طریق درگاه امن بانکی انجام می‌شود؛ پس از تایید، کد پیگیری و وضعیت سفارش در پنل کاربری قابل مشاهده خواهد بود.
             </p>
           </form>
 

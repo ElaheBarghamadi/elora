@@ -48,7 +48,6 @@ export function LoginPage() {
         {err.form && <p role="alert" className="t-caption !text-clay">{err.form}</p>}
         <Link to="/forgot-password" className="t-caption link-u self-start">رمز عبور را فراموش کرده‌اید؟</Link>
         <Submit loading={loading} label="ورود" />
-        <p className="t-caption bg-bone p-4">نسخهٔ نمایشی (Mock): <bdi className="ltr">demo@elora.example</bdi> / <bdi className="ltr">Demo1234</bdi></p>
       </form>
     </Shell>
   );
@@ -99,7 +98,7 @@ export function ForgotPasswordPage() {
   };
   return (
     <Shell title="بازیابی رمز عبور" sub="ایمیل حساب‌تان را وارد کنید." foot={<Link to="/login" className="underline">بازگشت به ورود</Link>}>
-      {state === 'ok' ? <p role="status" className="bg-bone p-6 t-body">اگر حسابی با این ایمیل وجود داشته باشد، پیوند بازیابی برای شما ارسال می‌شود. <span className="t-caption">(نسخهٔ نمایشی: ایمیلی ارسال نمی‌شود.)</span></p> : (
+      {state === 'ok' ? <p role="status" className="bg-bone p-6 t-body">اگر حسابی با این ایمیل وجود داشته باشد، پیوند بازیابی برای شما ارسال می‌شود.</p> : (
         <form onSubmit={submit} noValidate className="grid gap-6"><Field label="ایمیل" type="email" ltr value={email} onChange={(e) => setEmail(e.target.value)} error={err} /><Submit loading={state === 'loading'} label="ارسال پیوند بازیابی" /></form>)}
     </Shell>
   );

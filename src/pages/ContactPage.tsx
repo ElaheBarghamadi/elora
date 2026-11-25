@@ -29,7 +29,7 @@ export default function ContactPage() {
         <ul className="mt-8 space-y-3 text-[.95rem]"><li className="flex items-center gap-3"><Mail size={18} strokeWidth={1.3} /><bdi className="ltr">hello@elora.example</bdi></li><li className="flex items-center gap-3"><Phone size={18} strokeWidth={1.3} /><span>۰۲۱-۹۱۰۰۰۰۰۰ (شنبه تا چهارشنبه، ۹ تا ۱۸)</span></li></ul>
         <p className="t-caption mt-8">پاسخ بسیاری از سؤال‌ها در <Link to="/faq" className="underline">سؤالات متداول</Link>، <Link to="/shipping" className="underline">ارسال</Link> و <Link to="/returns" className="underline">مرجوعی</Link> آمده است.</p></div>
       <div className="lg:col-span-6 lg:col-start-7">
-        {state === 'ok' ? <div role="status" className="bg-bone p-10"><h2 className="t-sub">پیام شما ارسال شد</h2><p className="t-body mt-2 text-mute">سپاس! به‌زودی با شما تماس می‌گیریم. <span className="t-caption">(در نسخهٔ نمایشی، پیام جایی ارسال نمی‌شود.)</span></p></div> : (
+        {state === 'ok' ? <div role="status" className="bg-bone p-10"><h2 className="t-sub">پیام شما ارسال شد</h2><p className="t-body mt-2 text-mute">سپاس! به‌زودی با شما تماس می‌گیریم.</p></div> : (
           <form onSubmit={submit} noValidate className="grid gap-6">
             <Field label="نام و نام خانوادگی" value={f.name} onChange={set('name')} error={err.name} autoComplete="name" />
             <Field label="ایمیل" type="email" ltr value={f.email} onChange={set('email')} error={err.email} autoComplete="email" />
